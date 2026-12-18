@@ -20,8 +20,53 @@ Saar CRM runs on your own Windows office PC. **Your business data stays on that 
 
 **Free for 90 days. No card needed.** Plans and prices: [pnpcrm.com/pricing](https://pnpcrm.com/pricing).
 
+## 🌟 What you get
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/shot-dashboard-dark.png">
+  <img src="images/shot-dashboard-light.png" alt="Saar CRM dashboard" width="860">
+</picture>
+</div>
+
+| | |
+|---|---|
+| 🎯 **Leads and follow-ups** | Every inquiry in one pipeline, with one call list for today, overdue and upcoming. |
+| 📍 **Site visits** | Book, route and complete visits; the outcome moves the lead on. |
+| 👤 **Customers and money** | Quotations, payments, expenses, project progress and profit per customer. |
+| 👥 **Team and phones** | Owner, co-owner, manager and employee roles, with an Android app for the field. |
+| 🔒 **Your data stays with you** | Stored on your own PC, with encrypted daily backups and signed automatic updates. |
+
+<table>
+<tr>
+<td width="50%" align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/shot-leads-dark.png">
+  <img src="images/shot-leads-light.png" alt="Lead pipeline">
+</picture>
+<br/><sub>Lead Pipeline</sub>
+</td>
+<td width="50%" align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/shot-team-dark.png">
+  <img src="images/shot-team-light.png" alt="Team and phones">
+</picture>
+<br/><sub>Team &amp; Phones</sub>
+</td>
+</tr>
+</table>
+
+<sub>Screenshots use made-up demo data.</sub>
+
+### 💼 Buy or license Saar CRM
+
+Want it for your own business, under your brand, or as a full product purchase (code, server, website and release pipeline)? Write to **[saarsoftwaresolutions@gmail.com](mailto:saarsoftwaresolutions@gmail.com)** or message on [WhatsApp](https://wa.me/918799544606) for a live demo and pricing.
+
+---
+
 ## 📑 Contents
 
+- [What you get](#-what-you-get)
 - [Which file do I download?](#-which-file-do-i-download)
 - [Install on the office PC](#-install-on-the-office-pc)
 - [Phone app for your team](#-phone-app-for-your-team)
